@@ -9,7 +9,7 @@ Completed
 * Created the color picker.
 * Figured out how to change the color of an svg.
 * Created a wiki on github for progress reports.
-* Finished wireframes for the index page and single page.
+* Finished wireframes for the index page and single.html page.
 
 Incompleted
 * Convert all images from pdf to svg.

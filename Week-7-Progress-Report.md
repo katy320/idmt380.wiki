@@ -1,11 +1,9 @@
-### Week 7 Status Report
+### Group: Beta / Project: Michelangelo
 
-Group: Beta </br>
-Project Name: Michelangelo 
-Reporting Period: July 30th-August 6th, 2018
-Client: Phil Sinatra
-Project Manager: Katie Zhao
-Team Members: Nick Camarata , Axel Mortimer, Yuang Li
+# Reporting Period: July 30th-August 6th, 2018
+# Client: Phil Sinatra
+# Project Manager: Katie Zhao
+# Team Members: Nick Camarata , Axel Mortimer, Yuang Li
 
 ## Planned for this reporting period:
 * convert half of the PDF’s into SVG’s and image trace them to enclose the line paths

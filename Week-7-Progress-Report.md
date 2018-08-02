@@ -1,28 +1,28 @@
 ### Week 7 Status Report
 
-``Group: Beta
-``Project Name: Michelangelo 
+Group: Beta </br>
+Project Name: Michelangelo 
 Reporting Period: July 30th-August 6th, 2018
 Client: Phil Sinatra
 Project Manager: Katie Zhao
 Team Members: Nick Camarata , Axel Mortimer, Yuang Li
 
 ## Planned for this reporting period:
-*convert half of the PDF’s into SVG’s and image trace them to enclose the line paths
-*integrate the color picking palette with the webpage
-*have a functioning, nice looking webpage with at least one SVG coloring page to demo for the Alpha release
+* convert half of the PDF’s into SVG’s and image trace them to enclose the line paths
+* integrate the color picking palette with the webpage
+* have a functioning, nice looking webpage with at least one SVG coloring page to demo for the Alpha release
 
 ## Completed this reporting period:
-*
+* 
 
 ## Plans for the next reporting period:
-*continue to convert PDF’s into SVG’s and image trace them to enclose the line paths
-*edit the webpage, document code, testing
+* continue to convert PDF’s into SVG’s and image trace them to enclose the line paths
+* edit the webpage, document code, testing
 
 ## Schedule Update:
-*we are behind in converting PDF’s into SVG’s due to lack of knowledge with Adobe Illustrator and how much time it takes to manually connect the line paths
+* We are behind in converting PDF’s into SVG’s due to lack of knowledge with Adobe Illustrator and how much time it takes to manually connect the line paths
 
 ## Milestones:
-*Alpha – week 07
-*Beta – week 09
-*Final – finals week
+* Alpha – week 07
+* Beta – week 09
+* Final – finals week

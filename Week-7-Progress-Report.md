@@ -23,6 +23,6 @@
 * We are behind in converting PDF’s into SVG’s due to lack of knowledge with Adobe Illustrator and how much time it takes to manually connect the line paths
 
 ## Milestones:
-* Alpha – week 07
-* Beta – week 09
+* Alpha – week 08
+* Beta – week 10
 * Final – finals week

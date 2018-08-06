@@ -11,7 +11,9 @@
 * have a functioning, nice looking webpage with at least one SVG coloring page to demo for the Alpha release
 
 ## Completed this reporting period:
-* 
+* we have a working webpage!
+* updated and finalized the web, tablet, and mobile version of our wireframes
+* converted 6 PDFs into SVG, but realize they were not grouped. Overlaying the strokes does not work apparently.
 
 ## Plans for the next reporting period:
 * continue to convert PDF’s into SVG’s and image trace them to enclose the line paths

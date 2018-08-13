@@ -12,11 +12,9 @@
 
 ## Planned for this reporting period:
 
-* Continue to convert PDF’s into SVG’s and image trace them to enclose the line paths :pen:
-* Edit the webpage, document code, testing :page_facing_up:
-* Go live on site for Alpha Review w/ client :a:
-
-***
+:pen:Continue to convert PDF’s into SVG’s and image trace them to enclose the line paths 
+:page_facing_up:Edit the webpage, document code, testing 
+:a:Go live on site for Alpha Review w/ client
 
 ## Completed this reporting period:
 
@@ -26,8 +24,6 @@
 * Carousel fully implemented :carousel_horse:
 * Some fixes to color functionality :hammer:
 
-***
-
 ## Plans for the next reporting period:
 
 * Get all SVG's live on site :woman_artist:
@@ -35,8 +31,6 @@
 * Update Wiki where needed; mostly just removing George :scissors:
 * Work for a more robust color picker :art: 
 * Add color to hover selector :paintbrush:
-
-***
 
 ## Milestones:
 

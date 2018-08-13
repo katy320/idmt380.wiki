@@ -13,7 +13,9 @@
 ## Planned for this reporting period:
 
 :pen:Continue to convert PDF’s into SVG’s and image trace them to enclose the line paths 
+
 :page_facing_up:Edit the webpage, document code, testing 
+
 :a:Go live on site for Alpha Review w/ client
 
 ## Completed this reporting period:

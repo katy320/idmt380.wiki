@@ -1,8 +1,11 @@
 # Group: Beta / Project: _The Sweet World_ Coloring Book
 
 > Reporting Period: July 30th-August 6th, 2018
+
 > Client: Phil Sinatra
+
 > Project Manager: Katie Zhao
+
 > Team Members: Nick Camarata , Axel Mortimer, Yuang Li
 
 ***

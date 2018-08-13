@@ -34,7 +34,7 @@
 
 :woman_artist: Get all SVG's live on site 
 
-:bookmark_tabs: Review Alpha Test Logs and make as many fixes and considerations as possible 
+:bookmark_tabs: Review  and make as many fixes and considerations as possible 
 
 :scissors: Update Wiki where needed; mostly just removing George 
 

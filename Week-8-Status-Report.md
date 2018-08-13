@@ -1,4 +1,4 @@
-# Group: Beta / Project: _The Sweet World_ Coloring Book
+# Group: Beta / Project: Coloring Book
 
 > Reporting Period: July 30th-August 6th, 2018
 

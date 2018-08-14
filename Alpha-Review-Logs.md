@@ -36,4 +36,7 @@
 
 ## Alpha Review by Phil Sinatra:
 
-* To be added August 13th, 2008
+* In readme, say to "Clone the Repo"
+* Change carousel at smaller screen sizes
+* Develop a more robust color-picker
+* Readme failed instructions

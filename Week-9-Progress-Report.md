@@ -28,7 +28,7 @@
 
 💧 Fixed the gulpfile
 
-🎨 Updated the color picker
+🎨 Updated the color picker (still in progress)
 
 👽 Added the hover effect where your chosen color will appear in the group you're hovered over
 

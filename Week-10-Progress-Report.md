@@ -22,7 +22,7 @@
 
 ## Completed this reporting period:
 
-👨‍🎨 SVG's are completed and live
+👨‍🎨 SVG's are almost complete
 
 📅 Grid view available
 
@@ -39,6 +39,8 @@
 👍 Iron out the kinks
 
 🐇 Catch up on any feature we missed
+
+😞 SVGs
 
 ## Milestones:
 
